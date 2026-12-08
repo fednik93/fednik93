@@ -1,5 +1,9 @@
 <div align="center">
 
+<img src="./%D0%91%D1%83%D0%BB%D1%8C%D0%B4%D0%BE%D0%B3%20%D1%81%20%D0%BE%D1%81%D0%BB%D0%B5%D0%BF%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D0%B9%20%D1%83%D0%BB%D1%8B%D0%B1%D0%BA%D0%BE%D0%B9%20%D0%B8%20%D0%BF%D0%B0%D1%81%D1%82%D0%BE%D0%B9.png" alt="Smiling bulldog — a playful toothpaste advertisement parody" width="100%" />
+
+<sub>All tests passed. Keep smiling.</sub>
+
 <h1>Fedor Nikitin</h1>
 
 **Python Developer · Computer Science Student**
