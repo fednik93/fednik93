@@ -14,6 +14,15 @@ Moscow Polytechnic University
 
 ---
 
+## Honors & awards
+
+> **First Place — Practical Multimodality AI Hackathon**  
+> ASR/NLP Track · 2025
+
+Our university team won first place in an AI hackathon with SberTech as a technology partner. I contributed to speech recognition using Vosk and explored text post-processing for contextual analysis.
+
+[Read the official university announcement ↗](https://mospolytech.ru/news/komanda-studentov-moskovskogo-politekha-otlichilas-na-khakatone-prakticheskaya-multimodalnost/)
+
 ## About me
 
 I'm a third-year undergraduate student at Moscow Polytechnic University. I enjoy building Python applications, designing backend systems and making software more reliable through automated testing.
@@ -91,14 +100,6 @@ Contributed automated API tests to a robot fleet management platform, covering t
 
 `FastAPI` · `SQLAlchemy` · `pytest`
 
-## Honors & awards
-
-> **First Place — Practical Multimodality AI Hackathon**  
-> ASR/NLP Track · 2025
-
-Our university team won first place in an AI hackathon with SberTech as a technology partner. I contributed to speech recognition using Vosk and explored text post-processing for contextual analysis.
-
-[Read the official university announcement ↗](https://mospolytech.ru/news/komanda-studentov-moskovskogo-politekha-otlichilas-na-khakatone-prakticheskaya-multimodalnost/)
 
 ---
 
