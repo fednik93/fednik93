@@ -1,35 +1,109 @@
-# Hi, I'm Fedor Nikitin
+<div align="center">
 
-I'm a third-year undergraduate student at Moscow Polytechnic University, interested in Python development, backend systems and software reliability. I'm looking to gain research experience through international internships and to develop reliable, maintainable software.
+# Fedor Nikitin
 
-## Technical interests
+**Python Developer · Computer Science Student**
 
-- Backend development and API design
-- Automated software testing and reliability
-- Relational databases and data modelling
-- Applied AI and speech processing
+Backend Development · Software Testing · Applied AI
+
+Moscow Polytechnic University
+
+[![GitHub](https://img.shields.io/badge/GitHub-fednik93-181717?style=flat-square&logo=github)](https://github.com/fednik93)
+
+</div>
+
+---
+
+## About me
+
+I'm a third-year undergraduate student at Moscow Polytechnic University. I enjoy building Python applications, designing backend systems and making software more reliable through automated testing.
+
+My interests include API design, relational databases, software reliability and applied AI. I'm currently looking to gain research experience through international internships.
+
+## Technical toolkit
+
+<div align="center">
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-475569?style=for-the-badge&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white)
+![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-343434?style=for-the-badge&logo=flask&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+</div>
 
 ## Selected projects
 
-| Project | Description | Technologies |
-| --- | --- | --- |
-| [Tarot Journal](https://github.com/fednik93/tarot-journal) | Application core for a journaling service, with domain models, SQLite persistence and automated tests. Telegram integration is planned. | Python, SQLite, pytest |
-| [HTTP Log Analysis CLI](https://github.com/fednik93/T3) | Command-line utility for parsing JSON request logs, aggregating response times and generating reports. | Python, argparse, pytest |
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### [Tarot Journal](https://github.com/fednik93/tarot-journal)
+
+[![Tests](https://github.com/fednik93/tarot-journal/actions/workflows/ci.yml/badge.svg)](https://github.com/fednik93/tarot-journal/actions/workflows/ci.yml)
+
+Application core for a journaling service with modular domain models, random spread generation and persistent reading history. Telegram integration is planned.
+
+**Python · SQLite · pytest**
+
+</td>
+<td width="50%" valign="top">
+
+### [HTTP Log Analyzer](https://github.com/fednik93/http-log-analyzer)
+
+Command-line utility for parsing JSON request logs, aggregating response times and generating reports.
+
+**Python · argparse · pytest**
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+### [Mindflow](https://github.com/fednik93/mindflow)
+
+Coursework prototype for personal and shared notes, scheduling and experimental Google Calendar integration.
+
+**Flask · SQLite · OAuth 2.0**
+
+</td>
+<td valign="top">
+
+### [Scrap Management System](https://github.com/fednik93/scrap-management-system)
+
+Coursework web application for managing scrap metal collection requests, pricing and related services.
+
+**Django · SQLite · Django ORM**
+
+</td>
+</tr>
+</table>
 
 ## Team experience
 
 **RMS Platform — Software Testing**
 
-Contributed automated API tests to a team project for robot fleet management. Worked on task lifecycle validation, robot availability, error handling and concurrent request scenarios using FastAPI, SQLAlchemy and pytest.
+Contributed automated API tests to a robot fleet management platform, covering task lifecycle transitions, robot availability, error handling and concurrent request scenarios.
+
+`FastAPI` · `SQLAlchemy` · `pytest`
 
 ## Honors & awards
 
-**First Place — Practical Multimodality AI Hackathon, ASR/NLP Track (2025)**
+> **First Place — Practical Multimodality AI Hackathon**  
+> ASR/NLP Track · 2025
 
 Our university team won first place in an AI hackathon with SberTech as a technology partner. I contributed to speech recognition using Vosk and explored text post-processing for contextual analysis.
 
-[Official university announcement](https://mospolytech.ru/news/komanda-studentov-moskovskogo-politekha-otlichilas-na-khakatone-prakticheskaya-multimodalnost/)
+[Read the official university announcement ↗](https://mospolytech.ru/news/komanda-studentov-moskovskogo-politekha-otlichilas-na-khakatone-prakticheskaya-multimodalnost/)
 
-## Technical skills
+---
 
-Python · SQL · SQLite · FastAPI · SQLAlchemy · pytest · Git · Vosk
+<div align="center">
+
+Interested in building reliable software and exploring new research challenges.
+
+</div>
