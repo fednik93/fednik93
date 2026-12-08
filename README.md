@@ -1,18 +1,15 @@
 <div align="center">
 
-# Fedor Nikitin
+<h1>Fedor Nikitin</h1>
 
 **Python Developer · Computer Science Student**
 
-Backend Development · Software Testing · Applied AI
+Backend Engineering &nbsp; / &nbsp; Software Reliability &nbsp; / &nbsp; Applied AI
 
-Moscow Polytechnic University
-
-[![GitHub](https://img.shields.io/badge/GitHub-fednik93-181717?style=flat-square&logo=github)](https://github.com/fednik93)
+![Education](https://img.shields.io/badge/Moscow_Polytechnic-University-334155?style=flat-square&logo=academia&logoColor=white)
+[![Hackathon](https://img.shields.io/badge/AI_Hackathon-1st_Place-B8860B?style=flat-square&logo=googlescholar&logoColor=white)](https://mospolytech.ru/news/komanda-studentov-moskovskogo-politekha-otlichilas-na-khakatone-prakticheskaya-multimodalnost/)
 
 </div>
-
----
 
 ## Honors & awards
 
