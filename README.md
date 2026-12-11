@@ -11,6 +11,7 @@
 Backend Engineering &nbsp; / &nbsp; Software Reliability &nbsp; / &nbsp; Applied AI
 
 ![Education](https://img.shields.io/badge/Moscow_Polytechnic-University-334155?style=flat-square&logo=academia&logoColor=white)
+[![School 21](https://img.shields.io/badge/School_21-Main_Programme-21A038?style=flat-square&logoColor=white)](https://21-school.ru/)
 [![Hackathon](https://img.shields.io/badge/AI_Hackathon-1st_Place-B8860B?style=flat-square&logo=googlescholar&logoColor=white)](https://mospolytech.ru/news/komanda-studentov-moskovskogo-politekha-otlichilas-na-khakatone-prakticheskaya-multimodalnost/)
 
 </div>
@@ -29,6 +30,13 @@ Our university team won first place in an AI hackathon with SberTech as a techno
 I'm a third-year undergraduate student at Moscow Polytechnic University. I enjoy building Python applications, designing backend systems and making software more reliable through automated testing.
 
 My interests include API design, relational databases, software reliability and applied AI. I'm currently looking to gain research experience through international internships.
+
+## Education & training
+
+**Moscow Polytechnic University** — Bachelor's in Applied Informatics (2024–2028, expected)
+
+**School 21 (Sber)** — Admitted to the main IT training programme, December 2026.
+Successfully completed the intensive selection bootcamp (Piscine), gaining experience in programming, peer-to-peer learning and code review.
 
 ## Technical toolkit
 
